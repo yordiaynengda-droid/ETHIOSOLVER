@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#087443" />
+  <meta name="description" content="ETHIO SOLVER connects Ethiopian job seekers, employers, businesses and customers." />
+  <title>ETHIO SOLVER — Opportunities for Everyone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-stripe" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" data-page="home" aria-label="ETHIO SOLVER home">
+      <span class="brand-mark">ES</span>
+      <span>
+        <strong>ETHIO SOLVER</strong>
+        <small>OPPORTUNITIES FOR EVERYONE</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home" data-i18n="navHome">Home</button>
+      <button class="nav-link" data-page="jobs" data-i18n="navJobs">Find Jobs</button>
+      <button class="nav-link" data-page="businesses" data-i18n="navBusinesses">Businesses</button>
+      <button class="nav-link" data-page="post" data-i18n="navPost">Post Listing</button>
+    </nav>
+
+    <div class="header-actions">
+      <button id="languageToggle" class="language-btn" type="button">አማ</button>
+      <button class="btn btn-primary header-post" data-page="post" data-i18n="postFree">Post for free</button>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+    <button data-page="home" data-i18n="navHome">Home</button>
+    <button data-page="jobs" data-i18n="navJobs">Find Jobs</button>
+    <button data-page="businesses" data-i18n="navBusinesses">Businesses</button>
+    <button data-page="post" data-i18n="navPost">Post Listing</button>
+  </nav>
+
+  <main>
+    <!-- HOME PAGE -->
+    <section id="homePage" class="page active">
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow" data-i18n="heroEyebrow">MADE FOR ETHIOPIA 🇪🇹</span>
+
+          <h1 data-i18n="heroTitle">Your next opportunity starts here.</h1>
+
+          <p data-i18n="heroText">
+            Find work, discover local businesses, and create new opportunities — all in one place.
+          </p>
+
+          <div class="hero-search">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="homeSearch"
+              type="search"
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="Search jobs, businesses or locations..."
+            />
+            <button id="homeSearchButton" class="btn btn-yellow" data-i18n="searchButton">
+              Search
+            </button>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-light" data-page="jobs" data-i18n="exploreJobs">Explore jobs</button>
+            <button class="btn btn-outline-light" data-page="businesses" data-i18n="exploreBusinesses">Explore businesses</button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+          <div class="art-card art-card-main">
+            <span class="art-icon">✦</span>
+            <strong>New opportunities</strong>
+            <small>Discover what's possible</small>
+          </div>
+
+          <div class="art-card art-card-small">
+            <span>✓</span>
+            <div>
+              <strong>Built for Ethiopia</strong>
+              <small>Local connections</small>
+            </div>
+          </div>
+
+          <div class="art-dot"></div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="startHere">START HERE</span>
+            <h2 data-i18n="whatLooking">What are you looking for?</h2>
+          </div>
+          <p data-i18n="choosePath">Choose a path to get started.</p>
+        </div>
+
+        <div class="feature-grid">
+          <button class="feature-card" data-page="jobs">
+            <span class="feature-icon green">▣</span>
+            <strong data-i18n="findJobTitle">Find a job</strong>
+            <span data-i18n="findJobDesc">Explore work and internship opportunities.</span>
+            <b data-i18n="browseJobs">Browse jobs →</b>
+          </button>
+
+          <button class="feature-card" data-page="businesses">
+            <span class="feature-icon yellow">▤</span>
+            <strong data-i18n="discoverBusinessTitle">Discover businesses</strong>
+            <span data-i18n="discoverBusinessDesc">Find local shops, services and businesses.</span>
+            <b data-i18n="browseBusinesses">Browse businesses →</b>
+          </button>
+
+          <button class="feature-card" data-page="post">
+            <span class="feature-icon red">＋</span>
+            <strong data-i18n="postOpportunityTitle">Post an opportunity</strong>
+            <span data-i18n="postOpportunityDesc">Share a vacancy or introduce your business.</span>
+            <b data-i18n="createListing">Create a listing →</b>
+          </button>
+        </div>
+      </section>
+
+      <section class="section soft-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow" data-i18n="latest">LATEST</span>
+              <h2 data-i18n="featuredJobs">Featured job opportunities</h2>
+            </div>
+            <button class="text-button" data-page="jobs" data-i18n="viewAllJobs">
+              View all jobs →
+            </button>
+          </div>
+
+          <div id="homeJobList" class="listing-grid"></div>
+        </div>
+      </section>
+
+      <section class="section container trust-strip">
+        <div>
+          <span class="trust-icon">✓</span>
+          <strong data-i18n="freeToStart">Free to get started</strong>
+          <p data-i18n="freeToStartDesc">No listing or application fees in this demo.</p>
+        </div>
+
+        <div>
+          <span class="trust-icon">◎</span>
+          <strong data-i18n="localFocus">Focused on Ethiopia</strong>
+          <p data-i18n="localFocusDesc">Designed around local opportunities and communities.</p>
+        </div>
+
+        <div>
+          <span class="trust-icon">⌂</span>
+          <strong data-i18n="saferConnections">Safer connections</strong>
+          <p data-i18n="saferConnectionsDesc">Review listings carefully and report suspicious activity.</p>
+        </div>
+      </section>
+    </section>
+
+    <!-- JOBS PAGE -->
+    <section id="jobsPage" class="page container inner-page">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow" data-i18n="opportunities">OPPORTUNITIES</span>
+          <h1 data-i18n="findYourNextJob">Find your next job</h1>
+          <p data-i18n="jobsIntro">Search sample vacancies by title, company or city.</p>
+        </div>
+
+        <button class="btn btn-primary" data-page="post" data-i18n="postAJob">Post a job</button>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-field">
+          <span>⌕</span>
+          <input
+            id="jobSearch"
+            type="search"
+            data-i18n-placeholder="jobSearchPlaceholder"
+            placeholder="Job title, company or city"
+          />
+        </label>
+
+        <select id="jobTypeFilter" aria-label="Filter by job type">
+          <option value="" data-i18n="allTypes">All types</option>
+          <option>Full-time</option>
+          <option>Part-time</option>
+          <option>Internship</option>
+        </select>
+      </div>
+
+      <div id="jobList" class="listing-grid"></div>
+
+      <p class="demo-note" data-i18n="demoNote">
+        Demo content only. These are not verified, live vacancies.
+      </p>
+    </section>
+
+    <!-- BUSINESSES PAGE -->
+    <section id="businessesPage" class="page container inner-page">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow" data-i18n="localDirectory">LOCAL DIRECTORY</span>
+          <h1 data-i18n="discoverLocalBusinesses">Discover local businesses</h1>
+          <p data-i18n="businessIntro">Explore sample businesses and services in Ethiopia.</p>
+        </div>
+
+        <button class="btn btn-primary" data-page="post" data-i18n="addBusiness">Add a business</button>
+      </div>
+
+      <label class="search-field business-search">
+        <span>⌕</span>
+        <input
+          id="businessSearch"
+          type="search"
+          data-i18n-placeholder="businessSearchPlaceholder"
+          placeholder="Business name, category or city"
+        />
+      </label>
+
+      <div id="businessList" class="listing-grid"></div>
+
+      <p class="demo-note" data-i18n="demoBusinessNote">
+        Demo profiles only. Contact details are not provided.
+      </p>
+    </section>
+
+    <!-- POST LISTING PAGE -->
+    <section id="postPage" class="page container inner-page">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow" data-i18n="shareOpportunity">SHARE AN OPPORTUNITY</span>
+          <h1 data-i18n="createListingHeading">Create a listing</h1>
+          <p data-i18n="createListingIntro">Help people find your job vacancy or business.</p>
+        </div>
+      </div>
+
+      <form id="listingForm" class="form-card">
+        <div class="form-row">
+          <label for="listingType" data-i18n="listingType">What would you like to post?</label>
+          <select id="listingType">
+            <option value="job" data-i18n="jobVacancy">Job vacancy</option>
+            <option value="business" data-i18n="businessProfile">Business profile</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="listingTitle" data-i18n="titleName">Job title or business name</label>
+          <input id="listingTitle" required maxlength="90" placeholder="e.g. Sales Assistant" />
+        </div>
+
+        <div class="form-row">
+          <label for="listingLocation" data-i18n="cityLocation">City or location</label>
+          <input id="listingLocation" required maxlength="70" placeholder="e.g. Addis Ababa" />
+        </div>
+
+        <div class="form-row" id="jobTypeRow">
+          <label for="listingJobType" data-i18n="employmentType">Employment type</label>
+          <select id="listingJobType">
+            <option>Full-time</option>
+            <option>Part-time</option>
+            <option>Internship</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="listingDescription" data-i18n="description">Description</label>
+          <textarea
+            id="listingDescription"
+            required
+            maxlength="1200"
+            rows="5"
+            placeholder="Add useful details about this opportunity..."
+          ></textarea>
+        </div>
+
+        <div class="form-hint" data-i18n="demoFormHint">
+          This prototype saves listings only in this browser. It does not publish them online.
+        </div>
+
+        <button class="btn btn-primary submit-btn" type="submit" data-i18n="previewListing">
+          Preview listing
+        </button>
+
+        <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#" data-page="home">
+        <span class="brand-mark">ES</span>
+        <span>
+          <strong>ETHIO SOLVER</strong>
+          <small>OPPORTUNITIES FOR EVERYONE</small>
+        </span>
+      </a>
+
+      <p data-i18n="footerText">
+        Connecting people, jobs and businesses across Ethiopia.
+      </p>
+
+      <small>
+        © <span id="year"></span> ETHIO SOLVER ·
+        <span data-i18n="demoPrototype">Prototype demonstration</span>
+      </small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
